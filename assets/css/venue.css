@@ -1,0 +1,138 @@
+.venue-container {
+    width: 100%;
+    max-width: 1400px;
+    min-height: 560px;
+    margin: 0 auto;
+    padding: 60px 24px 85px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 60px;
+    color: #ffffff;
+}
+
+.venue-info {
+    flex: 1;
+    min-width: 0;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+.section-label {
+    color: #2AA6C7;
+    font-size: 16px;
+    font-weight: bold;
+    letter-spacing: 4px;
+    margin-bottom: 20px;
+}
+
+.venue-info h1 {
+    color: #ffffff;
+    font-size: 48px;
+    line-height: 1.2;
+    margin-bottom: 24px;
+}
+
+.venue-description {
+    color: #d5e5f5;
+    font-size: 18px;
+    line-height: 1.8;
+    max-width: 600px;
+    margin-bottom: 30px;
+}
+
+.venue-feature {
+    display: flex;
+    align-items: center;
+    gap: 18px;
+    margin-bottom: 20px;
+}
+
+.feature-icon {
+    width: 50px;
+    height: 50px;
+    min-width: 50px;
+    border-radius: 50%;
+    background-color: rgba(42, 166, 199, 0.15);
+    border: 1px solid #2AA6C7;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 22px;
+}
+
+.venue-feature p {
+    color: #ffffff;
+    font-size: 17px;
+    line-height: 1.5;
+}
+
+.directions-btn {
+    display: inline-block;
+    width: fit-content;
+    margin-top: 20px;
+    padding: 15px 30px;
+    border: 2px solid #2AA6C7;
+    border-radius: 30px;
+    color: #ffffff;
+    background-color: transparent;
+    text-decoration: none;
+    font-size: 16px;
+    font-weight: bold;
+    transition: 0.3s ease;
+}
+
+.directions-btn:hover {
+    background-color: #2AA6C7;
+    color: #ffffff;
+}
+
+.venue-image {
+    flex: 1;
+    min-width: 0;
+    height: 480px;
+    border-radius: 18px;
+    overflow: hidden;
+    border: 1px solid rgba(42, 166, 199, 0.3);
+}
+
+.venue-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: transform 0.4s ease;
+}
+
+.venue-image img:hover {
+    transform: scale(1.04);
+}
+
+@media (max-width: 900px) {
+    .venue-container {
+        gap: 35px;
+        padding: 45px 20px 70px;
+    }
+    .venue-info h1 {
+        font-size: 38px;
+    }
+    .venue-image {
+        height: 380px;
+    }
+}
+
+@media (max-width: 650px) {
+    .venue-container {
+        flex-direction: column;
+        align-items: stretch;
+        gap: 35px;
+        padding: 35px 15px 60px;
+    }
+    .venue-info h1 {
+        font-size: 32px;
+    }
+    .venue-image {
+        width: 100%;
+        height: 280px;
+    }
+}

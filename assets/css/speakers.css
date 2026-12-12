@@ -1,0 +1,132 @@
+.speakers-container {
+    max-width: 1400px;
+    margin: 0 auto;
+    padding: 55px 24px 85px;
+    color: #ffffff;
+}
+
+.speakers-header {
+    text-align: center;
+    margin-bottom: 45px;
+}
+
+.speakers-header h1 {
+    font-size: 38px;
+    color: #ffffff;
+    margin-bottom: 15px;
+}
+
+.speakers-header h1::after {
+    content: "";
+    display: block;
+    width: 65px;
+    height: 4px;
+    background: #2AA6C7;
+    margin: 12px auto 0;
+    border-radius: 5px;
+}
+
+.speakers-header p {
+    color: #D1D9E6;
+    font-size: 16px;
+    line-height: 1.6;
+}
+
+.speakers-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+}
+
+.speaker {
+    display: grid;
+    grid-template-columns: 110px 1fr;
+    gap: 15px;
+    padding: 18px;
+    background-color: #ffffff;
+    border: 1px solid #e5e5e5;
+    border-radius: 12px;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.2);
+    transition: 0.3s ease;
+}
+
+.speaker:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.3);
+}
+
+.speaker img {
+    width: 110px;
+    height: 140px;
+    object-fit: cover;
+    border-radius: 8px;
+    grid-row: 1;
+    grid-column: 1;
+}
+
+.speaker-details {
+    grid-column: 2;
+    grid-row: 1;
+}
+
+.speaker-details h2 {
+    color: #080F1D;
+    font-size: 18px;
+    margin-bottom: 6px;
+}
+
+.speaker-details h3 {
+    color: #009BC7;
+    font-size: 14px;
+    margin-bottom: 12px;
+}
+
+.bio {
+    color: #444444;
+    font-size: 13px;
+    line-height: 1.6;
+    margin-bottom: 15px;
+}
+
+.sessions {
+    grid-column: 1 / -1;
+    border-top: 1px solid #dddddd;
+    padding-top: 10px;
+}
+
+.sessions h4 {
+    color: #080F1D;
+    margin-bottom: 8px;
+}
+
+.sessions ul {
+    padding-left: 20px;
+    color: #333333;
+    line-height: 1.7;
+}
+
+.sessions li::marker {
+    color: #2AA6C7;
+}
+
+@media (max-width: 1000px) {
+    .speakers-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 650px) {
+    .speakers-container {
+        padding: 36px 15px 65px;
+    }
+    .speakers-header h1 {
+        font-size: 30px;
+    }
+    .speakers-grid {
+        grid-template-columns: 1fr;
+    }
+    .speaker img {
+        width: 100px;
+        height: 130px;
+    }
+}

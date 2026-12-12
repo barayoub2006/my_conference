@@ -1,0 +1,191 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    min-height: 100vh;
+    background:
+        radial-gradient(ellipse at 100% 0%, #064A9B 0%, transparent 35%),
+        radial-gradient(ellipse at 0% 100%, #063B85 0%, transparent 35%),
+        linear-gradient(135deg, #080F1D, #0B1930, #071426);
+    color: #1F2937;
+    padding: 30px 20px;
+}
+
+/* Main Container */
+
+main {
+    max-width: 850px;
+    margin: 0 auto;
+    padding: 35px;
+    background: #FFFFFF;
+    border-radius: 16px;
+    box-shadow: 0 10px 35px rgba(0, 0, 0, 0.2);
+}
+
+/* Page Header */
+
+.page-header {
+    margin-bottom: 30px;
+}
+
+.page-header h1 {
+    color: #123B5D;
+    font-size: 27px;
+    margin-bottom: 10px;
+}
+
+.page-header p {
+    color: #64748B;
+    font-size: 14px;
+}
+
+.page-header a {
+    display: inline-block;
+    margin-bottom: 20px;
+    color: #1687A7;
+    text-decoration: none;
+    font-size: 14px;
+}
+
+.page-header a:hover {
+    text-decoration: underline;
+}
+
+/* Form Container */
+
+#edit-registration-form {
+    width: 100%;
+    background: #FFFFFF;
+}
+
+#edit-registration-form > div {
+    margin-bottom: 23px;
+}
+
+/* Form Labels */
+
+#edit-registration-form label {
+    display: block;
+    margin-bottom: 9px;
+    color: #334155;
+    font-size: 14px;
+    font-weight: bold;
+}
+
+/* Form Inputs */
+
+#edit-registration-form input,
+#edit-registration-form select {
+    width: 100%;
+    height: 45px;
+    padding: 0 13px;
+    border: 1px solid #CBD5E1;
+    border-radius: 7px;
+    background: #FFFFFF;
+    color: #334155;
+    font-size: 14px;
+    outline: none;
+    transition: 0.3s;
+}
+
+#edit-registration-form input:focus,
+#edit-registration-form select:focus {
+    border-color: #2AA6C7;
+    box-shadow: 0 0 0 3px rgba(42, 166, 199, 0.12);
+}
+
+/* Certificate Section */
+
+.certificate-box {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 15px;
+    padding: 16px;
+    background: #F8FAFC;
+    border: 1px solid #E2E8F0;
+    border-radius: 8px;
+}
+
+#certificate-name {
+    color: #475569;
+    font-size: 14px;
+    overflow-wrap: anywhere;
+}
+
+#preview-certificate {
+    color: #1687A7;
+    font-size: 13px;
+    font-weight: bold;
+    text-decoration: none;
+    white-space: nowrap;
+}
+
+#preview-certificate:hover {
+    text-decoration: underline;
+}
+
+/* Form Buttons */
+
+.save-btn,
+.cancel-btn {
+    display: inline-block;
+    padding: 12px 25px;
+    border: none;
+    border-radius: 7px;
+    font-size: 14px;
+    font-weight: bold;
+    cursor: pointer;
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+.save-btn {
+    background: #2AA6C7;
+    color: #FFFFFF;
+}
+
+.save-btn:hover {
+    background: #1687A7;
+}
+
+.cancel-btn {
+    margin-left: 10px;
+    background: #E2E8F0;
+    color: #334155;
+}
+
+.cancel-btn:hover {
+    background: #CBD5E1;
+}
+
+/* Responsive Design */
+
+@media (max-width: 600px) {
+    body {
+        padding: 15px 10px;
+    }
+
+    main {
+        padding: 22px 18px;
+    }
+
+    .page-header h1 {
+        font-size: 23px;
+    }
+
+    .certificate-box {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+    .save-btn,
+    .cancel-btn {
+        padding: 11px 18px;
+    }
+}
